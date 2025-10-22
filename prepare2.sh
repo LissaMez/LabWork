@@ -10,12 +10,7 @@ SCRIPT_PATH="./backup.sh"
 #echo "$LOG_DIR"
 #echo "$BACKUP_DIR"
 
-f_clear()
-{
 
-echo "f_clear function"
-
-}
 
 
 f_filesgen()
@@ -63,7 +58,7 @@ rm -rf "$LOG_DIR"
 
 if [ ! -d "$LOG_DIR" ]; then
 	mkdir "$LOG_DIR" 
-#echo "tttt"
+
 f_filesgen "$LOG_DIR"
 
 fi
